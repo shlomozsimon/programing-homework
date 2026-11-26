@@ -9,7 +9,7 @@ def get_number_of_values():
     """
 
     #the user hasnt entered a vaule yet so the number of values is set to 0
-    number_of_values = 0;
+    number_of_values = 0
 
 
     # checks if the number of values is within the allowed range
