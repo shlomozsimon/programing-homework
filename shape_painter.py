@@ -17,7 +17,7 @@ def getRadius( radiusString ):
     return int( radiusString )
 
 def parseRectangleLine( line ):
-    _shapeStr, ulPtStr, lrPtStr, colorStr = line.split(';')
+    shapeStr, ulPtStr, lrPtStr, colorStr = line.split(';')
     ulPt = getPoint( ulPtStr )
     lrPt = getPoint( lrPtStr )
     color = getColor( colorStr )

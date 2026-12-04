@@ -1,0 +1,132 @@
+Employee Name: John Dillinger
+   ----- Gross Pay Calculation ------
+   Hours Worked:   41.00
+       Pay Rate: $   19.25 per hour
+       Base Pay: $  770.00
+   Overtime Pay: $   28.88
+      Gross Pay: $  798.88
+
+   ----- Deductions -----------------
+    Retirement: $   15.98
+Medical Insurance: $  209.80
+      Taxable Pay: $  573.10
+
+   ----- Tax Calculations -----------
+    Federal Tax: $   28.66
+      State Tax: $   22.92
+Social Security: $   42.98
+
+         Net Pay: $  478.54
+
+-------------------- Cut Here -------------------------------
+
+Employee Name: John Wilkes Booth
+   ----- Gross Pay Calculation ------
+   Hours Worked:   35.00
+       Pay Rate: $   21.50 per hour
+       Base Pay: $  752.50
+   Overtime Pay: $    0.00
+      Gross Pay: $  752.50
+
+   ----- Deductions -----------------
+    Retirement: $    7.53
+Medical Insurance: $   87.65
+      Taxable Pay: $  657.32
+
+   ----- Tax Calculations -----------
+    Federal Tax: $   32.87
+      State Tax: $   32.87
+Social Security: $   49.30
+
+         Net Pay: $  542.28
+
+-------------------- Cut Here -------------------------------
+
+Employee Name: Alphonse Capone
+   ----- Gross Pay Calculation ------
+   Hours Worked:    4.00
+       Pay Rate: $  500.00 per hour
+       Base Pay: $ 2000.00
+   Overtime Pay: $    0.00
+      Gross Pay: $ 2000.00
+
+   ----- Deductions -----------------
+    Retirement: $  200.00
+Medical Insurance: $  351.20
+      Taxable Pay: $ 1448.80
+
+   ----- Tax Calculations -----------
+    Federal Tax: $    0.00
+      State Tax: $    0.00
+Social Security: $  108.66
+
+         Net Pay: $ 1340.14
+
+-------------------- Cut Here -------------------------------
+
+Employee Name: Carlo Gambino
+   ----- Gross Pay Calculation ------
+   Hours Worked:   50.00
+       Pay Rate: $   42.50 per hour
+       Base Pay: $ 1700.00
+   Overtime Pay: $  637.50
+      Gross Pay: $ 2337.50
+
+   ----- Deductions -----------------
+    Retirement: $    0.00
+Medical Insurance: $  209.80
+      Taxable Pay: $ 2127.70
+
+   ----- Tax Calculations -----------
+    Federal Tax: $  138.30
+      State Tax: $   85.11
+Social Security: $  159.58
+
+         Net Pay: $ 1744.71
+
+-------------------- Cut Here -------------------------------
+
+Employee Name: Martha Stewart
+   ----- Gross Pay Calculation ------
+   Hours Worked:   20.50
+       Pay Rate: $   35.50 per hour
+       Base Pay: $  727.75
+   Overtime Pay: $    0.00
+      Gross Pay: $  727.75
+
+   ----- Deductions -----------------
+    Retirement: $   72.78
+Medical Insurance: $   87.65
+      Taxable Pay: $  567.32
+
+   ----- Tax Calculations -----------
+    Federal Tax: $   45.39
+      State Tax: $   25.53
+Social Security: $   42.55
+
+         Net Pay: $  453.85
+
+-------------------- Cut Here -------------------------------
+
+Employee Name: Willie Sutton
+   ----- Gross Pay Calculation ------
+   Hours Worked:   55.00
+       Pay Rate: $    3.75 per hour
+       Base Pay: $  150.00
+   Overtime Pay: $   84.38
+      Gross Pay: $  234.38
+
+   ----- Deductions -----------------
+    Retirement: $   11.72
+Medical Insurance: $   87.65
+      Taxable Pay: $  135.01
+
+   ----- Tax Calculations -----------
+    Federal Tax: $    6.08
+      State Tax: $    4.73
+Social Security: $   10.13
+
+         Net Pay: $  114.07
+
+-------------------- Cut Here -------------------------------
+
